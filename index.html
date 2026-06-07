@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food App — Доставка їжі</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="logo">🍔 Food App</a>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Головна</a>
+      <a href="menu.html">Асортимент</a>
+      <a href="cart.html">Кошик <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="subtitle">Онлайн доставка їжі</p>
+        <h1>Смачна їжа з доставкою прямо до тебе</h1>
+        <p>
+          Замовляй піцу, бургери, суші, салати, десерти та напої.
+          Food App доставить твоє замовлення швидко, гаряче та зручно.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn primary">Перейти до меню</a>
+          <a href="cart.html" class="btn secondary">Відкрити кошик</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="big-food">🍕</div>
+        <h3>Pizza Special</h3>
+        <p>Сир, томати, соус, базилік</p>
+        <strong>249 грн</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="advantages">
+    <div class="container">
+      <h2>Чому обирають нас?</h2>
+
+      <div class="advantages-grid">
+        <div class="advantage-card">
+          <span>🚀</span>
+          <h3>Швидка доставка</h3>
+          <p>Доставляємо замовлення в середньому за 30–45 хвилин.</p>
+        </div>
+
+        <div class="advantage-card">
+          <span>🥗</span>
+          <h3>Свіжі продукти</h3>
+          <p>Готуємо їжу тільки після оформлення замовлення.</p>
+        </div>
+
+        <div class="advantage-card">
+          <span>💳</span>
+          <h3>Зручна оплата</h3>
+          <p>Оплата готівкою або картою при отриманні.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="popular">
+    <div class="container">
+      <div class="section-head">
+        <p>Популярне</p>
+        <h2>Найчастіше замовляють</h2>
+      </div>
+
+      <div class="products-grid" id="popularProducts"></div>
+
+      <div class="center">
+        <a href="menu.html" class="btn primary">Дивитися весь асортимент</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Food App. Онлайн доставка їжі.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

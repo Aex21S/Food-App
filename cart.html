@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кошик — Food App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="logo">🍔 Food App</a>
+
+    <nav class="nav-links">
+      <a href="index.html">Головна</a>
+      <a href="menu.html">Асортимент</a>
+      <a href="cart.html" class="active">Кошик <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-title">
+    <div class="container">
+      <p>Оформлення замовлення</p>
+      <h1>Ваш кошик</h1>
+      <span>Перевірте замовлення та введіть дані для доставки.</span>
+    </div>
+  </section>
+
+  <section class="cart-page">
+    <div class="container cart-layout">
+
+      <div class="cart-box">
+        <h2>Товари у кошику</h2>
+        <div id="cartItems"></div>
+
+        <div class="cart-summary">
+          <div>
+            <span>Сума замовлення:</span>
+            <strong id="cartTotal">0 грн</strong>
+          </div>
+
+          <div>
+            <span>Доставка:</span>
+            <strong id="deliveryPrice">60 грн</strong>
+          </div>
+
+          <div class="grand-total">
+            <span>Разом до оплати:</span>
+            <strong id="grandTotal">0 грн</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-box">
+        <h2>Дані для доставки</h2>
+
+        <form id="orderForm">
+          <label>
+            Ваше ім’я
+            <input type="text" id="customerName" placeholder="Наприклад: Андрій" required>
+          </label>
+
+          <label>
+            Телефон
+            <input type="tel" id="customerPhone" placeholder="+380 XX XXX XX XX" required>
+          </label>
+
+          <label>
+            Адреса доставки
+            <input type="text" id="customerAddress" placeholder="Вулиця, будинок, квартира" required>
+          </label>
+
+          <label>
+            Спосіб оплати
+            <select id="paymentMethod" required>
+              <option value="">Оберіть спосіб оплати</option>
+              <option value="Готівка">Готівка при отриманні</option>
+              <option value="Карта">Карткою при отриманні</option>
+              <option value="Онлайн">Онлайн оплата</option>
+            </select>
+          </label>
+
+          <label>
+            Коментар до замовлення
+            <textarea id="comment" placeholder="Наприклад: не дзвонити у двері"></textarea>
+          </label>
+
+          <button type="submit" class="btn primary full">Оформити доставку</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Food App. Онлайн доставка їжі.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

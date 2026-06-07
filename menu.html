@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Асортимент — Food App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="logo">🍔 Food App</a>
+
+    <nav class="nav-links">
+      <a href="index.html">Головна</a>
+      <a href="menu.html" class="active">Асортимент</a>
+      <a href="cart.html">Кошик <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-title">
+    <div class="container">
+      <p>Меню Food App</p>
+      <h1>Наш асортимент</h1>
+      <span>Обери страву, додай у кошик та оформи доставку онлайн.</span>
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="container">
+      <div class="menu-controls">
+        <input type="text" id="searchInput" placeholder="Пошук страви...">
+
+        <div class="filters">
+          <button class="filter-btn active" data-category="all">Усі</button>
+          <button class="filter-btn" data-category="pizza">Піца</button>
+          <button class="filter-btn" data-category="burger">Бургери</button>
+          <button class="filter-btn" data-category="sushi">Суші</button>
+          <button class="filter-btn" data-category="salad">Салати</button>
+          <button class="filter-btn" data-category="drink">Напої</button>
+          <button class="filter-btn" data-category="dessert">Десерти</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Food App. Онлайн доставка їжі.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
